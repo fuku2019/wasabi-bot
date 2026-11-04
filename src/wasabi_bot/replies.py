@@ -4,7 +4,7 @@ WASABI_REPLY = "くっだらねえ！なんだよそれ！わっかわっかし�
 MOSIKASITE = "もしかして: [わさび](https://ja.wikipedia.org/wiki/%E3%83%AF%E3%82%B5%E3%83%93)"
 
 # (通常版, レア版) の組。レアかどうかは自動投稿時に決まり（確率は config の rare_percent）、その後のボタンの返信もレア版になる
-WASABI_POST = ("わさび", "本わさび")
+WASABI_POST = ("わさび", ":pea_pod: 本わさび:pea_pod:")
 EAT_REPLY = ("鼻がツーンとした！", "鼻がツーンとしなかった！")
 TISSUE_REPLY = ("お前は許されないことした！:rage:", "お前は絶対に許されないことした！:rage::rage::rage:")
 DIRTY_JOKE_REPLY = (
